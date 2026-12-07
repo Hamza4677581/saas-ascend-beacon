@@ -15,28 +15,28 @@ const benefits = [
     title: "Faster Time-to-Market",
     description: "Launch 3x faster with our proven GTM playbooks and execution frameworks.",
     metric: "67% faster launches",
-    color: "text-blue-400"
+    color: "text-primary"
   },
   {
     icon: DollarSign,
     title: "Revenue Predictability",
     description: "Build sustainable revenue engines with predictable growth trajectories.",
     metric: "$50M+ generated",
-    color: "text-green-400"
+    color: "text-primary"
   },
   {
     icon: Shield,
     title: "Risk Mitigation",
     description: "Avoid costly mistakes with battle-tested strategies and market insights.",
     metric: "90% success rate",
-    color: "text-purple-400"
+    color: "text-primary"
   },
   {
     icon: Zap,
     title: "Scalable Systems",
     description: "Build operations and processes that scale with your growth ambitions.",
     metric: "10x growth achieved",
-    color: "text-orange-400"
+    color: "text-primary"
   }
 ];
 
@@ -51,7 +51,7 @@ const achievements = [
 
 const BenefitsSection = () => {
   return (
-    <section id="benefits" className="py-24 bg-muted/20">
+    <section id="benefits" className="bg-background py-20 md:py-24">
       <div className="container mx-auto px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
@@ -62,9 +62,9 @@ const BenefitsSection = () => {
               </Badge>
               
               <h2 className="text-3xl md:text-5xl font-bold leading-tight">
-                The Strategic
+                The strategic
                 <span className="block bg-gradient-primary bg-clip-text text-transparent">
-                  Advantage
+                  advantage
                 </span>
                 Your SaaS Deserves
               </h2>

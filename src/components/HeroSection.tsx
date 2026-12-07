@@ -1,99 +1,70 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Rocket, TrendingUp } from "lucide-react";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import dashboardImage from "@/assets/dashboard-hero.jpg";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center bg-background overflow-hidden pt-20 md:pt-24">
-      {/* Background Elements */}
-      <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background/60 pointer-events-none" />
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl animate-pulse pointer-events-none" />
-      <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-primary-glow/5 rounded-full blur-3xl animate-pulse delay-1000 pointer-events-none" />
-      
-      <div className="relative z-10 container mx-auto px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Content */}
-          <div className="space-y-8 text-center lg:text-left">
-            <div className="space-y-4">
-              <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium border border-primary/20">
-                <Rocket className="w-4 h-4" />
-                Launch & Scale Faster
-              </div>
-              
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
-                <span className="bg-gradient-primary bg-clip-text text-transparent">
-                  GTM Excellence
-                </span>
-                <span className="block text-foreground mt-2">
-                  for SaaS, AI, B2B & Tech
-                </span>
-              </h1>
-              
-              <p className="text-lg md:text-xl text-muted-foreground/90 max-w-xl pt-2">
-                Build scalable revenue engines that outperform traditional sales teams by 300%+
-              </p>
-              
-              <p className="text-base text-muted-foreground max-w-xl">
-                From strategy to execution, we deliver proven systems that transform companies into market leaders.
-              </p>
-            </div>
-            
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <Button variant="hero" size="lg" asChild className="group">
-                <a href="https://calendly.com/hamzamaqsood334/30min" target="_blank" rel="noopener noreferrer">
-                  Start Your Growth Journey
-                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                </a>
-              </Button>
-              <Button variant="outline" size="lg" asChild className="border-primary/20 hover:bg-primary/10">
-                <a href="/case-studies">
-                  View Case Studies
-                </a>
-              </Button>
-            </div>
-            
-            {/* Stats */}
-            <div className="flex flex-wrap gap-6 lg:gap-8 justify-center lg:justify-start pt-6">
-              <div className="text-center lg:text-left">
-                <div className="text-2xl md:text-3xl font-bold text-primary">300%</div>
-                <div className="text-xs md:text-sm text-muted-foreground">Avg Growth</div>
-              </div>
-              <div className="text-center lg:text-left">
-                <div className="text-2xl md:text-3xl font-bold text-primary">90%</div>
-                <div className="text-xs md:text-sm text-muted-foreground">Retention</div>
-              </div>
-              <div className="text-center lg:text-left">
-                <div className="text-2xl md:text-3xl font-bold text-primary">50+</div>
-                <div className="text-xs md:text-sm text-muted-foreground">Success Stories</div>
-              </div>
-            </div>
+    <section className="overflow-hidden bg-background pb-14 pt-28 md:pb-20 md:pt-36">
+      <div className="container mx-auto px-6 lg:px-8">
+        <div className="mx-auto max-w-4xl text-center">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-2 text-sm font-medium text-primary">
+            <span className="h-2 w-2 rounded-full bg-primary" />
+            GTM for SaaS, AI, B2B &amp; tech
           </div>
-          
-          {/* Image */}
-          <div className="relative lg:mt-0">
-            <div className="relative rounded-2xl overflow-hidden shadow-glow">
-              <img 
-                src={dashboardImage} 
-                alt="GTM Dashboard Analytics" 
-                className="w-full h-auto object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/20 to-transparent" />
-            </div>
-            
-            {/* Floating Stats Card */}
-            <div className="absolute -bottom-4 -left-4 lg:-bottom-6 lg:-left-6 bg-gradient-card border border-primary/20 rounded-xl p-4 lg:p-6 shadow-card backdrop-blur-sm">
-              <div className="flex items-center gap-3">
-                <div className="p-2 bg-primary/20 rounded-lg">
-                  <TrendingUp className="w-5 h-5 lg:w-6 lg:h-6 text-primary" />
-                </div>
-                <div>
-                  <div className="text-base lg:text-lg font-bold">$50M+</div>
-                  <div className="text-xs lg:text-sm text-muted-foreground">Revenue Generated</div>
-                </div>
-              </div>
-            </div>
+
+          <h1 className="text-4xl font-semibold leading-tight sm:text-5xl md:text-6xl">
+            Build a GTM engine
+            <span className="block text-primary">that scales.</span>
+          </h1>
+
+          <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl">
+            We connect outbound, revenue operations, and automation into a focused system for predictable growth.
+          </p>
+
+          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+            <Button variant="hero" size="lg" asChild>
+              <a href="https://calendly.com/hamzamaqsood334/30min" target="_blank" rel="noopener noreferrer">
+                Book a strategy call
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </a>
+            </Button>
+            <Button variant="outline" size="lg" asChild>
+              <a href="/case-studies">Explore case studies</a>
+            </Button>
           </div>
         </div>
+
+        <figure className="mx-auto mt-12 max-w-6xl md:mt-16">
+          <div className="overflow-hidden rounded-lg border border-primary/20 bg-card p-2 shadow-card md:p-3">
+            <img
+              src={dashboardImage}
+              alt="Illustrative GTM dashboard showing revenue, calls booked, and pipeline activity"
+              className="aspect-video w-full rounded-md object-cover"
+            />
+          </div>
+          <figcaption className="mt-5 grid grid-cols-1 gap-4 text-center sm:grid-cols-3 sm:divide-x sm:divide-border">
+            <div className="px-3">
+              <span className="block font-semibold text-foreground">Pipeline generation</span>
+              <span className="mt-1 block text-sm text-muted-foreground">Qualified conversations</span>
+            </div>
+            <div className="px-3">
+              <span className="block font-semibold text-foreground">GTM systems</span>
+              <span className="mt-1 block text-sm text-muted-foreground">Connected tools &amp; workflows</span>
+            </div>
+            <div className="px-3">
+              <span className="block font-semibold text-foreground">Revenue operations</span>
+              <span className="mt-1 block text-sm text-muted-foreground">Clearer growth visibility</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <a
+          href="#trusted-by"
+          className="mx-auto mt-10 flex w-fit items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-primary"
+        >
+          See who we work with
+          <ArrowDown className="h-4 w-4" />
+        </a>
       </div>
     </section>
   );

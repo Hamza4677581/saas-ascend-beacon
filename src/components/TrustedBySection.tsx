@@ -1,51 +1,49 @@
+const trustedCompanies = [
+  "Y Combinator",
+  "Thoma Bravo",
+  "General Catalyst",
+  "Accel",
+  "Sequoia Capital",
+  "Andreessen Horowitz",
+  "Kleiner Perkins",
+  "Greylock Partners",
+  "Lightspeed Venture Partners",
+  "Benchmark",
+  "Index Ventures",
+  "NEA",
+  "Bessemer Venture Partners",
+  "IVP",
+  "Insight Partners",
+  "Tiger Global",
+  "First Round Capital",
+  "Foundation Capital",
+  "Battery Ventures",
+  "Emergence Capital",
+  "Redpoint Ventures",
+  "GGV Capital",
+  "Scale Venture Partners",
+  "Mayfield",
+];
+
 const TrustedBySection = () => {
-  const trustedCompanies = [
-    "Y Combinator",
-    "Thoma Bravo",
-    "General Catalyst",
-    "Accel",
-    "Sequoia Capital",
-    "Andreessen Horowitz",
-    "Kleiner Perkins",
-    "Greylock Partners",
-    "Lightspeed Venture Partners",
-    "Benchmark",
-    "Index Ventures",
-    "NEA",
-    "Bessemer Venture Partners",
-    "IVP",
-    "Insight Partners",
-    "Tiger Global",
-    "First Round Capital",
-    "Foundation Capital",
-    "Battery Ventures",
-    "Emergence Capital",
-    "Redpoint Ventures",
-    "GGV Capital",
-    "Scale Venture Partners",
-    "Mayfield",
-  ];
+  const repeatedCompanies = [...trustedCompanies, ...trustedCompanies];
 
   return (
-    <section className="py-12 bg-background border-b border-border">
+    <section id="trusted-by" className="overflow-hidden border-y border-border bg-background py-8 md:py-10">
       <div className="container mx-auto px-6 lg:px-8">
-        <div className="text-center mb-8">
-          <p className="text-sm text-muted-foreground font-medium">
-            Trusted by PortCo's of leading VC firms and some enterprises
-          </p>
-        </div>
-        
-        <div className="relative overflow-hidden">
-          <div className="flex animate-marquee-fast">
-            {[...trustedCompanies, ...trustedCompanies].map((company, index) => (
-              <div 
+        <p className="mb-6 text-center text-sm font-medium text-muted-foreground">
+          Trusted by PortCos of leading VC firms and enterprise teams
+        </p>
+        <div className="relative overflow-hidden" aria-label="Venture firms and enterprise teams">
+          <div className="flex w-max animate-marquee-fast motion-reduce:animate-none">
+            {repeatedCompanies.map((company, index) => (
+              <span
                 key={`${company}-${index}`}
-                className="flex-shrink-0 mx-8 flex items-center justify-center h-16 min-w-[200px]"
+                aria-hidden={index >= trustedCompanies.length}
+                className="flex h-12 shrink-0 items-center px-6 text-base font-semibold text-foreground/80 transition-colors hover:text-primary md:px-8 md:text-lg"
               >
-                <span className="text-lg font-semibold text-muted-foreground hover:text-foreground transition-colors duration-300">
-                  {company}
-                </span>
-              </div>
+                {company}
+              </span>
             ))}
           </div>
         </div>

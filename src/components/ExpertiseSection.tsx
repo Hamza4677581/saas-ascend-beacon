@@ -31,14 +31,14 @@ const ExpertiseSection = () => {
   ];
 
   return (
-    <section className="py-16 bg-background border-y border-border">
+    <section id="expertise" className="border-b border-border bg-background py-14 md:py-16">
       <div className="container mx-auto px-6 lg:px-8">
         <div className="text-center mb-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-4">
-            Our <span className="bg-gradient-primary bg-clip-text text-transparent">Tech Stack Expertise</span>
+          <h2 className="text-2xl font-bold md:text-3xl">
+            Your GTM tools, <span className="text-primary">working as one</span>
           </h2>
-          <p className="text-muted-foreground">
-            Expert implementation and integration across leading GTM and automation platforms
+          <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">
+            Strategy, systems, and automation across the platforms modern revenue teams rely on.
           </p>
         </div>
         
@@ -47,9 +47,9 @@ const ExpertiseSection = () => {
             {[...techStack, ...techStack, ...techStack].map((tech, index) => (
               <div 
                 key={`${tech}-${index}`}
-                className="flex-shrink-0 flex items-center justify-center h-20 min-w-[180px] bg-gradient-card rounded-lg border border-primary/20 px-6 hover:shadow-card transition-all duration-300"
+                className="flex h-16 min-w-[150px] shrink-0 items-center justify-center border-r border-border px-6 md:min-w-[180px]"
               >
-                <span className="text-lg font-semibold hover:scale-110 transition-transform duration-300">
+                <span className="text-base font-semibold text-foreground/90 transition-colors duration-300 hover:text-primary md:text-lg">
                   {tech}
                 </span>
               </div>

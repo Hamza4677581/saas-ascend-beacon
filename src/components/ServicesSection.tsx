@@ -58,22 +58,22 @@ const services = [
 
 const ServicesSection = () => {
   return (
-    <section id="services" className="py-24 bg-background">
+    <section id="services" className="bg-background py-20 md:py-24">
       <div className="container mx-auto px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium border border-primary/20 mb-6">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-2 text-sm font-medium text-primary">
             <ChartLine className="w-4 h-4" />
             Our Expertise
           </div>
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            Complete GTM Solutions for
+            GTM systems for
             <span className="block bg-gradient-primary bg-clip-text text-transparent">
-              SaaS Success
+              modern revenue teams
             </span>
           </h2>
           <p className="text-xl text-muted-foreground">
-            From strategy to execution, we cover every aspect of your go-to-market journey with proven methodologies and expert guidance.
+            From outbound and Clay workflows to RevOps and AI acceleration, we build the systems behind sustainable growth.
           </p>
         </div>
 
@@ -83,7 +83,7 @@ const ServicesSection = () => {
             return (
               <Card 
                 key={service.title}
-                className="relative group hover:shadow-card transition-all duration-300 bg-gradient-card border-primary/10 hover:border-primary/20 cursor-pointer"
+                className="relative group cursor-pointer border-border bg-card transition-all duration-300 hover:border-primary/30 hover:shadow-card"
                 onClick={() => window.location.href = service.path}
               >
               <CardHeader className="pb-4">
@@ -126,7 +126,7 @@ const ServicesSection = () => {
             <span className="font-medium">Need a custom solution?</span>
           </div>
           <p className="text-muted-foreground mb-6">
-            Every SaaS is unique. Let's discuss how we can tailor our approach to your specific challenges.
+            Every growth challenge is different. Let’s shape the right mix of strategy, systems, and execution for your team.
           </p>
         </div>
       </div>
